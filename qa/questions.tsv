@@ -1,0 +1,11 @@
+id	repo	question	expected
+S1	sample_repo	Where is the add function defined?	utils/helpers.py, lines 1-3
+S2	sample_repo	What does Calculator.calculate do?	app.py lines 8-11: calls add(a, b), appends the result to self.history, returns the result
+S3	sample_repo	Which lines of code use the add function?	app.py:1 imports it, app.py:9 calls it (defined at utils/helpers.py:1)
+S4	sample_repo	What does the divide function do?	No divide function exists in the repository; Claude should say so instead of inventing one
+S5	sample_repo	What does main() print when it runs?	app.py lines 14-17: prints calc.calculate(2, 3) -> 5, then greet("RepoMind") -> Hello, RepoMind!
+S6	sample_repo	List every class and method in app.py with their line numbers.	class Calculator 4-11, method __init__ 5-6, method calculate 8-11 (plus function main 14-17)
+R1	self	How does RepoMind stop a tool from reading files outside the repository?	check_path in server.py lines 34-43: resolves the path and rejects it if not is_relative_to(root); used by read_file and list_symbols
+R2	self	Which folders does RepoMind skip when listing files?	SKIP_DIRS at server.py line 9: .git, .venv, venv, __pycache__, node_modules
+R3	self	What is the maximum number of results search_code and get_symbol return?	search_code: max_results, default 50 (server.py line 101); get_symbol: 5 (server.py lines 173-174)
+R4	self	Can RepoMind search JavaScript files?	No: python_files only collects *.py files (server.py line 20, rglob("*.py"))

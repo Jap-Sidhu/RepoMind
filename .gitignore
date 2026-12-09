@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# pytest cache
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Keep the fake __pycache__ folder in the sample repo: it tests that RepoMind skips junk folders
+!tests/sample_repo/__pycache__/

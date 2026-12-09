@@ -1,0 +1,1 @@
+{"mcpServers": {"repomind": {"command": "/Users/japdeepsidhu/Desktop/Repomind/.venv/bin/python", "args": ["/Users/japdeepsidhu/Desktop/Repomind/server.py"], "env": {"REPOMIND_ROOT": "/Users/japdeepsidhu/Desktop/Repomind/tests/sample_repo"}}}}
